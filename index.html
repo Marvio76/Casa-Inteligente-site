@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,10 +14,14 @@
         }
 
         :root {
-            --primary: #cc0000; /* strong red */
-            --secondary: #880000; /* darker red */
-            --accent: #ff4d4d; /* lighter red accent */
-            --dark: #1a1a1a; /* soft black */
+            --primary: #cc0000;
+            /* strong red */
+            --secondary: #880000;
+            /* darker red */
+            --accent: #ff4d4d;
+            /* lighter red accent */
+            --dark: #1a1a1a;
+            /* soft black */
             --light: #f8f9fa;
             --text: #333333;
             --success: #00a800;
@@ -128,8 +133,15 @@
         }
 
         @keyframes float {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(30px); }
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(30px);
+            }
         }
 
         .hero-content {
@@ -145,6 +157,7 @@
                 opacity: 0;
                 transform: translateY(30px);
             }
+
             to {
                 opacity: 1;
                 transform: translateY(0);
@@ -234,7 +247,7 @@
             background: #fff;
             padding: 3rem 2rem;
             border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
         }
 
         .idea-content p {
@@ -271,13 +284,13 @@
             background: #fff;
             padding: 1.5rem;
             border-radius: 12px;
-            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
 
         .idea-card:hover {
             transform: translateY(-8px);
-            box-shadow: 0 12px 32px rgba(0,0,0,0.15);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
         }
 
         .idea-card h4 {
@@ -586,12 +599,14 @@
         }
     </style>
 </head>
+
 <body>
     <!-- Header com Bootstrap Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container-fluid">
             <a class="navbar-brand" href="#home">⚡Casa Inteligente </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
@@ -635,7 +650,8 @@
     <section class="idea" id="idea">
         <div class="section-title">Ideia do <span>Projeto</span></div>
         <div class="idea-content">
-            <p>Desenvolver protótipo funcional e de baixo custo para automação residencial, adaptado à realidade do Maranhão e famílias populares.</p>
+            <p>Desenvolver protótipo funcional e de baixo custo para automação residencial, adaptado à realidade do
+                Maranhão e famílias populares.</p>
             <div class="cards-grid">
                 <div class="idea-card">
                     <h4>🏠 O que faz</h4>
@@ -645,6 +661,7 @@
                         <li>Controla equipamentos pelo celular</li>
                         <li>Economiza energia</li>
                         <li>Aumenta conforto e segurança</li>
+                        <li><strong>Capta e trata água da chuva para reaproveitamento sustentável</strong></li>
                     </ul>
                 </div>
                 <div class="idea-card">
@@ -667,7 +684,8 @@
                 </div>
                 <div class="idea-card">
                     <h4>📦 Resumo</h4>
-                    <p>Protótipo de automação residencial inteligente, acessível e escalável para modernizar residências com economia e eficiência.</p>
+                    <p>Protótipo de automação residencial inteligente, acessível e escalável para modernizar residências
+                        com economia e eficiência.</p>
                 </div>
             </div>
         </div>
@@ -683,14 +701,16 @@
                 <p>Controle automático e manual de iluminação para otimizar o consumo e o conforto dos moradores.</p>
             </div>
             <div class="feature-card">
-                <div class="feature-icon">🌡️</div>
-                <h3>Monitoramento de Temperatura</h3>
-                <p>Sistema que acompanha e regula a temperatura ambiente para maior bem-estar.</p>
+                <div class="feature-icon">💧</div>
+                <h3>Captação Inteligente de Água da Chuva</h3>
+                <p>Solução automatizada que realiza a coleta, filtragem e monitoramento da qualidade da água da chuva,
+                    permitindo seu reaproveitamento de forma segura e sustentável.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">⚡</div>
                 <h3>Economia de Energia</h3>
-                <p>Redução significativa na conta de energia através de automações inteligentes e monitoramento em tempo real.</p>
+                <p>Redução significativa na conta de energia através de automações inteligentes e monitoramento em tempo
+                    real.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">🏠</div>
@@ -823,7 +843,8 @@
                 <a href="#">LinkedIn</a>
                 <a href="#">Email</a>
             </div>
-            <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(0, 212, 255, 0.2); opacity: 0.7;">
+            <div
+                style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(0, 212, 255, 0.2); opacity: 0.7;">
                 <p>&copy; 2026 Inteligência & Arquitetura. Todos os direitos reservados.</p>
             </div>
         </div>
@@ -831,4 +852,5 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
