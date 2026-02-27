@@ -238,6 +238,39 @@
             transform: translateY(-3px);
         }
 
+        /* Nosso Projeto Section */
+        .project {
+            padding: 6rem 2rem;
+            background: var(--light);
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .project-subtitle {
+            text-align: center;
+            font-size: 1.25rem;
+            color: var(--text);
+            margin-bottom: 2rem;
+        }
+        .project-images {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+        }
+        .project-image {
+            max-width: 500px;
+        }
+        .project-image img {
+            width: 100%;
+            border-radius: 12px;
+        }
+        .project-image p {
+            text-align: center;
+            margin-top: 0.5rem;
+            font-size: 0.95rem;
+            color: var(--text);
+        }
+
         /* Features Section */
         .features {
             padding: 6rem 2rem;
@@ -641,6 +674,9 @@
                         <a class="nav-link" href="#objectives">Objetivos</a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link" href="#nosso-projeto">Nosso Projeto</a>
+                    </li>
+                    <li class="nav-item">
                         <a class="nav-link" href="#contact">Contato</a>
                     </li>
                 </ul>
@@ -659,6 +695,22 @@
             <div class="cta-buttons">
                 <button class="btn btn-primary">Conheça Nossa Solução</button>
                 <button class="btn btn-secondary">Saiba Mais</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosso Projeto Section -->
+    <section class="project" id="nosso-projeto">
+        <div class="section-title">Nosso <span>Projeto</span></div>
+        <p class="project-subtitle">Nosso Projeto.</p>
+        <div class="project-images">
+            <div class="project-image">
+                <img src="casa-inteligente.jpg.jpeg" alt="imagem renderizada da casa">
+                <p>Descrição da Foto 1: imagem renderizada da casa</p>
+            </div>
+            <div class="project-image">
+                <img src="planta-casa-inteligente.jpg.jpeg" alt="planta baixa técnica">
+                <p>Descrição da Foto 2: planta baixa técnica</p>
             </div>
         </div>
     </section>
